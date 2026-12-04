@@ -26,6 +26,9 @@ I am currently exploring the field of cybersecurity and learning the basics of p
 
 ## 📂 Projects
 - Digital Literacy Portfolio (CSE0001 Project)
+- Hydration-Coach
+- Learn-Path
+- Harry-potter-s-cloak-invisibility
 
 ---
 
