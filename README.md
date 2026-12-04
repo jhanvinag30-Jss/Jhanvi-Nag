@@ -1,6 +1,6 @@
 # Hi, I'm Jhanvi Nag 👋
 
-🎓 First-year Integrated MTech student in Computer Science (Cybersecurity)  
+🎓 Second-year Integrated MTech student in Computer Science (Cybersecurity)  
 🏫 VIT Bhopal University  
 
 ---
